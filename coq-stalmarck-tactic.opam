@@ -12,7 +12,7 @@ synopsis: "Coq tactic and verified tool for proving tautologies using Stålmarck
 build: ["dune" "build" "-p" name "-j" jobs]
 depends: [
   "ocaml" {>= "4.09.0"}
-  "dune" {>= "2.8"}
+  "dune" {>= "3.21"}
   "coq" {= "dev"}
   "coq-stalmarck" {= version}
 ]

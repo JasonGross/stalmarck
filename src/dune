@@ -5,17 +5,17 @@
  (modules :standard \ stal lexer parser main)
  (libraries rocq-runtime.plugins.ltac stal))
 
-(coq.pp (modules staltac))
+(rocq.pp (modules staltac))
 
 (library
  (name stal)
  (public_name coq-stalmarck-tactic.stal)
  (modules stal))
 
-(coq.extraction
+(rocq.extraction
  (prelude Extract)
  (extracted_modules stal)
-;(theories Stalmarck.Algorithm)
+ (theories Stdlib Stalmarck.Algorithm)
 )
 
 (ocamllex lexer)
